@@ -1,0 +1,266 @@
+
+
+.header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+/* ---------- تسجيل الدخول ---------- */
+.login-card {
+  max-width: 420px;
+  margin-inline: auto;
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.login-form {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.field label {
+  font-weight: 500;
+}
+
+.field-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.form-error {
+  margin: 0;
+  color: var(--color-danger);
+  font-weight: 500;
+}
+
+.form-errors {
+  margin: 0 0 var(--space-4);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-6);
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-sm);
+  color: var(--color-danger);
+  background-color: var(--color-surface);
+}
+
+/* ---------- لوحة الإدارة ---------- */
+.dashboard-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.dashboard-bar h2 {
+  margin: 0;
+}
+
+.dashboard-actions,
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.term-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.term-table th,
+.term-table td {
+  padding: var(--space-3) var(--space-4);
+  text-align: start;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.term-table th {
+  background-color: var(--color-surface-alt);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.term-table tr:last-child td {
+  border-bottom: none;
+}
+
+.term-table .actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.term-table .btn {
+  padding: var(--space-1) var(--space-2);
+  font-size: 0.85rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px var(--space-2);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  background-color: var(--color-surface-alt);
+  color: var(--color-text-muted);
+}
+
+.badge--published {
+  color: var(--color-success);
+}
+
+/* ---------- نموذج المصطلح ---------- */
+.editor {
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.form-fields {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+}
+
+.form-group {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  margin: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.form-group legend {
+  padding-inline: var(--space-1);
+  font-weight: 700;
+}
+
+.bilingual {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 720px) {
+  .bilingual {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.rows-block {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.rows-block legend {
+  padding-inline: var(--space-1);
+  font-weight: 700;
+}
+
+.rows {
+  display: grid;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.row-card {
+  display: grid;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.row-card .btn {
+  justify-self: start;
+}
+
+.form-actions {
+  margin-top: var(--space-6);
+}
+
+textarea.input {
+  min-height: 90px;
+}
+
+textarea.code-input {
+  min-height: 120px;
+  direction: ltr;
+  text-align: left;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.9rem;
+}
+
+/* ---------- النوافذ المنبثقة ---------- */
+.dialog {
+  width: min(640px, 95vw);
+  max-height: 90vh;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.3);
+}
+
+.dialog::backdrop {
+  background-color: rgba(15, 23, 42, 0.5);
+}
+
+.dialog-body {
+  padding: var(--space-6);
+  overflow-y: auto;
+}
+
+.preview-term h3 {
+  margin-bottom: var(--space-2);
+}
+
+.preview-term h4 {
+  margin: var(--space-4) 0 var(--space-1);
+  color: var(--color-primary);
+}
+
+.preview-term p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+/* ---------- الاستجابة للشاشات الصغيرة ---------- */
+@media (max-width: 479px) {
+  .login-card,
+  .editor {
+    padding: var(--space-4);
+  }
+
+  .term-table th,
+  .term-table td {
+    padding: var(--space-2);
+  }
+}
