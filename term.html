@@ -6,8 +6,38 @@
   <title>تفاصيل المصطلح</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <!-- صفحة تفاصيل المصطلح (سيتم بناؤها في المرحلة 5) -->
+<body data-page-title="page.term">
+  <header class="site-header">
+    <div class="container header-row">
+      <h1 class="site-title"><a href="index.html" data-i18n="site.title">منصة المصطلحات التقنية</a></h1>
+      <button class="btn btn-ghost" id="lang-toggle" type="button">English</button>
+    </div>
+  </header>
+
+  <main class="site-main container">
+    <nav class="breadcrumb" aria-label="مسار التنقل">
+      <a href="index.html" data-i18n="term.back" class="return">← العودة إلى كل المصطلحات</a>
+    </nav>
+
+    <div class="state-message" id="status-message" role="status" hidden></div>
+
+    <article id="term-content" hidden>
+      <header class="term-header">
+        <span class="card-category" id="term-category"></span>
+        <h2 class="term-title" id="term-name"></h2>
+        <p class="term-short" id="term-short"></p>
+      </header>
+
+      <div id="term-sections"></div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" data-i18n="site.footer">منصة تعليمية مصغرة لشرح المصطلحات التقنية</div>
+  </footer>
+
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
   <script type="module" src="js/term.js"></script>
 </body>
 </html>
